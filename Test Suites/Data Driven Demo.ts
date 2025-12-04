@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>Data Driven Demo</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>1</numberOfRerun>
+   <pageLoadTimeout>30</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>true</rerunImmediately>
+   <testSuiteGuid>1156cdee-30b9-438a-a5de-d06e93b22944</testSuiteGuid>
+   <testCaseLink>
+      <guid>8037a5bf-4022-48e2-af42-67920cf3882a</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <iterationNameVariable>
+         <defaultValue>findTestData('LoginData')</defaultValue>
+         <description></description>
+         <id>46287e7a-929f-40a5-8c13-3229689762cb</id>
+         <masked>false</masked>
+         <name>username</name>
+      </iterationNameVariable>
+      <testCaseId>Test Cases/Data Driven Testing Demo</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>a5e15725-c276-4cc5-ab3d-1b5c15cc46c4</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/LoginData</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>a5e15725-c276-4cc5-ab3d-1b5c15cc46c4</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>username</value>
+         <variableId>46287e7a-929f-40a5-8c13-3229689762cb</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>a5e15725-c276-4cc5-ab3d-1b5c15cc46c4</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>password</value>
+         <variableId>9f25650b-5c97-4257-a16e-3dd7d10e3ac5</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

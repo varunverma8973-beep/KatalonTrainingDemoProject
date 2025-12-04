@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>ScriptMode_demo</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>0bfbe802-014d-4fc5-83af-3a6d10302251</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5459f7b6-30eb-40ae-b612-aef7d66038a7</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'student'</defaultValue>
+      <description></description>
+      <id>5459f7b6-30eb-40ae-b612-aef7d66038a7</id>
+      <masked>false</masked>
+      <name>input_Username_username</name>
+   </variable>
+</TestCaseEntity>
